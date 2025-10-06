@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📚 LibNote - Educational Social Platform
 
 A modern, student-friendly mobile application built with React Native and Expo for sharing, discovering, and discussing course notes, solutions, and learning materials in a collaborative environment.
@@ -126,3 +127,6 @@ npm install -g @expo/cli
 ---
 
 **LibNote** - Empowering students through collaborative learning! 📚✨
+=======
+# tubitak_stars_frontend
+>>>>>>> 83093490401ef4f8622ebcf8d460a97341e3dbf5
